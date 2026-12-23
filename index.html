@@ -261,15 +261,16 @@ footer a:hover { color: rgba(255,255,255,0.8); }
 <section id="home" class="active">
 <div class="hero">
 <div class="hero-badge">San Mateo County · California</div>
-<h1>Divorce is overwhelming.<br><em>I help you figure out what to do next.</em></h1>
-<p class="hero-sub">Practical one-on-one help for California parents and individuals dealing with custody, co-parenting, attorneys, paperwork, housing, assets, and support.</p>
-<button class="hero-btn" onclick="openCalendly()">Talk through your situation — free</button>
-<p class="hero-note">No commitment · No sales pitch · Just a real conversation</p>
+<h1>Custody fight in San Mateo County?<br><em>Walk into every step prepared.</em></h1>
+<p class="hero-sub">I went through eight years of California custody proceedings. Now I help parents prepare for Family Court Services custody counseling, mediation and attorney meetings, and handle the co-parenting messages in between. Practical help by video, not legal advice.</p>
+<button class="hero-btn" onclick="openCalendly()">Book a free 30-minute call</button>
+<p class="hero-note"><a href="guides/prepare-for-san-mateo-custody-counseling.html" style="color:var(--navy)">Free guide: prepare for your custody counseling appointment</a></p>
+<p class="hero-note">Free 30-minute call by video · Paid sessions from $200 · Not legal advice</p>
 </div>
 
 <div class="quote-band">
 <blockquote>"I spent eight years learning how California divorce works while living through it. Now I help other people understand what is happening and prepare for what comes next."</blockquote>
-<cite>— Founder, California Divorce Navigator</cite>
+<cite>— Josh Roy, founder, California Divorce Navigator</cite>
 </div>
 
 <div class="stats">
@@ -394,7 +395,7 @@ footer a:hover { color: rgba(255,255,255,0.8); }
 <section id="about">
 <div class="page-content">
 <div class="label">About</div>
-<div class="section-title">I learned this the hard way.</div>
+<div class="section-title">I'm Josh Roy. I learned this the hard way.</div>
 <div class="pull-quote">"I spent eight years going through divorce in California. I built this service to give other people the practical help I wish I had."</div>
 <p class="body-p">My divorce involved court, mediation, custody, financial paperwork, housing, assets, and years of co-parenting. The process was hard. The daily uncertainty was just as hard: what to do next, what to put in writing, which documents mattered, and which professional to call.</p>
 <p class="body-p">I learned that a lawyer, therapist, mediator, and financial professional each solve different problems. I help people sort out the problem in front of them, prepare useful questions, and arrive at those professional conversations organized.</p>
@@ -422,6 +423,10 @@ footer a:hover { color: rgba(255,255,255,0.8); }
 <div class="label">Services</div>
 <div class="section-title">How I can help</div>
 <p class="body-p">Start with the problem that feels hardest today. We will work out what you can do now, what can wait, and which questions belong with a lawyer or another licensed professional.</p>
+
+<div class="service"><div class="service-head"><span class="service-name">Pricing</span><span class="service-tag">Clear and upfront</span></div><p><strong>Free</strong> 30-minute discovery call · <strong>$200</strong> focused session (one problem, 60 minutes) · <strong>$350</strong> full assessment (your situation mapped, with a written action plan) · <strong>$750/month</strong> ongoing support · <strong>$1,500/month</strong> intensive support during a hearing, mediation or move. All sessions are by video.</p></div>
+
+<div class="service"><div class="service-head"><span class="service-name">Custody counseling prep</span><span class="service-tag">$200 · 75 min · video</span></div><p>For parents with a Family Court Services custody counseling or mediation appointment coming up. We turn your situation into a one-page parenting plan proposal, separate real concerns from frustrations, decide where you can give, and practice the conversation. <a href="guides/prepare-for-san-mateo-custody-counseling.html" style="color:var(--navy)">Read the free guide first.</a></p></div>
 
 <div class="service"><div class="service-head"><span class="service-name">Free discovery call</span><span class="service-tag">No charge · 30 min</span></div><p>Tell me where you are. I'll tell you whether and how I can help. No obligation. Come with whatever feels most confusing or urgent — we'll start there.</p></div>
 
@@ -479,6 +484,7 @@ footer a:hover { color: rgba(255,255,255,0.8); }
   </div>
   <p id="intakeError" class="intake-error" style="display:none">Please fill in your name and a valid email.</p>
   <button type="submit" class="btn-cta">Send this to me →</button>
+  <p style="font-size:12px;color:var(--muted);margin-top:10px">If no email app opens, write to cadivorcenavigator@gmail.com or <a onclick="openCalendly()" style="color:var(--navy);cursor:pointer">book the free call directly</a>.</p>
 </form>
 </div>
 
@@ -498,6 +504,7 @@ footer a:hover { color: rgba(255,255,255,0.8); }
 <p class="body-p">Start with the question that is creating the most stress. These resources help you prepare; they do not replace advice from a lawyer.</p>
 
 <div class="resource-group-label">Start with one useful answer</div>
+<div class="resource"><div class="resource-icon">🏛️</div><div><h4><a href="guides/prepare-for-san-mateo-custody-counseling.html" style="color:var(--navy)">Prepare for custody counseling in San Mateo County</a></h4><p>What the Family Court Services appointment is, what to bring, and how to walk in ready.</p></div></div>
 <div class="resource"><div class="resource-icon">💬</div><div><h4><a href="guides/difficult-coparenting-message.html" style="color:var(--navy)">Before you reply to a difficult co-parenting message</a></h4><p>A five-minute way to slow down, find the real question, and write a shorter answer.</p></div></div>
 <div class="resource"><div class="resource-icon">🗂️</div><div><h4><a href="guides/prepare-for-divorce-attorney-meeting.html" style="color:var(--navy)">Prepare for a divorce attorney meeting</a></h4><p>Bring a one-page summary, the right documents, and the questions only your lawyer can answer.</p></div></div>
 <div class="resource"><div class="resource-icon">↔️</div><div><h4><a href="guides/coparenting-or-parallel-parenting.html" style="color:var(--navy)">Co-parenting or parallel parenting?</a></h4><p>See why less contact and clearer boundaries may help when every conversation turns into conflict.</p></div></div>
@@ -641,11 +648,8 @@ function submitIntake(event) {
 }
 
 function openCalendly() {
-// Reset checkbox and button each time
-document.getElementById('ackCheck').checked = false;
-document.getElementById('ackBtn').disabled = true;
-document.getElementById('ackOverlay').classList.add('open');
 document.body.style.overflow = 'hidden';
+proceedToCalendly();
 }
 
 function proceedToCalendly() {
